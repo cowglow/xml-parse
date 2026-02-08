@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <title>XML to JSON Parser</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <!--    <link rel="stylesheet" href="/style.css">-->
+    <script type="module" src="/src/main.ts"></script>
+</head>
+<body>
+<div id="app" class="container">
+    <h1>XML → JSON Parser</h1>
+    <p>Drop an XML file here or click to select one.</p>
+
+    <label class="dropzone" id="dropzone">
+        Drag & drop XML file here
+        <strong>or click to browse</strong>
+        <input type="file" id="fileInput" accept=".xml,text/xml,application/xml"/>
+    </label>
+
+    <div class="status" id="status">
+        No file selected.
+    </div>
+
+    <div class="output">
+        <h2>Parsed JSON</h2>
+        <pre id="jsonOutput">// JSON output will appear here</pre>
+    </div>
+</div>
+</body>
+</html>
